@@ -14,9 +14,9 @@ gukeo/
 │   ├── style.css       디자인
 │   └── app.js          탭 전환 · 채점 · 해설 · 타이머 · 저장
 ├── data/
-│   ├── passage1.js     지문 1 (현재는 형식 확인용 예시)
-│   ├── passage2.js     지문 2 (비어 있음)
-│   ├── passage3.js     지문 3 (비어 있음)
+│   ├── passage1.js     지문 1 — 돈을 많이 벌면 삶이 더 나아질까 (10문항 / 38.9점)
+│   ├── passage2.js     지문 2 — 삶과 맞닿은 예술 (10문항 / 38.7점)
+│   ├── passage3.js     지문 3 — 평화의 반대는 무엇일까 (10문항 / 38.2점)
 │   └── passage4.js     지문 4 (비어 있음)
 ├── ANALYSIS.md         중간고사 시험지 분석 = 출제 기준서
 └── netlify.toml
