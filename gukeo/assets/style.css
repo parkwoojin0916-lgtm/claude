@@ -396,3 +396,24 @@ main{
   .bracket-a::before{position:static; display:block; margin-bottom:4px}
   .bracket-a{padding-left:10px}
 }
+
+/* ---------- 회차 구분선 ---------- */
+.round-sep{
+  display:flex; align-items:center; gap:10px;
+  margin:4px 0 2px; padding:10px 16px;
+  border-radius:10px;
+  background:linear-gradient(90deg, rgba(29,53,87,.07), rgba(29,53,87,0));
+  border-left:3px solid var(--navy);
+}
+.round-sep .round-no{
+  font-family:var(--sans); font-weight:700; font-size:.82rem;
+  letter-spacing:.02em; color:var(--navy);
+  background:#fff; border:1px solid rgba(29,53,87,.25);
+  border-radius:999px; padding:3px 10px; flex:none;
+}
+.round-sep .round-label{
+  font-family:var(--sans); font-size:.86rem; color:#55565c; line-height:1.5;
+}
+@media (max-width:600px){
+  .round-sep{flex-direction:column; align-items:flex-start; gap:6px; padding:10px 12px}
+}

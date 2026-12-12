@@ -14,10 +14,10 @@ gukeo/
 │   ├── style.css       디자인
 │   └── app.js          탭 전환 · 채점 · 해설 · 타이머 · 저장
 ├── data/
-│   ├── passage1.js     지문 1 — 돈을 많이 벌면 삶이 더 나아질까 (10문항 / 38.9점)
-│   ├── passage2.js     지문 2 — 삶과 맞닿은 예술 (10문항 / 38.7점)
-│   ├── passage3.js     지문 3 — 평화의 반대는 무엇일까 (10문항 / 38.2점)
-│   └── passage4.js     지문 4 (비어 있음)
+│   ├── passage1.js     지문 1 — 돈을 많이 벌면 삶이 더 나아질까 (20문항 / 78.6점)
+│   ├── passage2.js     지문 2 — 삶과 맞닿은 예술 (20문항 / 78.2점)
+│   ├── passage3.js     지문 3 — 평화의 반대는 무엇일까 (20문항 / 77.8점)
+│   └── passage4.js     지문 4 — 탄소 술래잡기: 이산화 탄소 포집·활용·저장 (10문항 / 38.0점)
 ├── ANALYSIS.md         중간고사 시험지 분석 = 출제 기준서
 └── netlify.toml
 ```
@@ -83,4 +83,18 @@ npx -y @netlify/mcp@latest --site-id 3f87016e-0c9c-4eb1-a21a-8334167800ed --prox
 ```bash
 cd gukeo && python3 -m http.server 8777
 # http://localhost:8777
+```
+
+## 회차 구분
+
+지문 데이터에 `rounds: { 1: '설명', 2: '설명' }` 을 두고 각 문항에 `round: 1` 또는
+`round: 2` 를 붙이면, 문제 목록에 회차 구분선이 들어갑니다. `round` 가 없는 문항은
+1회차로 처리됩니다.
+
+```js
+rounds: { 1: '기본 세트 — …', 2: '심화 세트 — …' },
+questions: [
+  { number: 1,  round: 1, … },
+  { number: 11, round: 2, … }
+]
 ```

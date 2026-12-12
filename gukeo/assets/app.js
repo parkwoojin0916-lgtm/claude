@@ -299,7 +299,20 @@
     main.appendChild(renderPassage(p));
 
     var qPanel = el('div', 'question-panel');
+    var lastRound = null;
     p.questions.forEach(function (q) {
+      var r = q.round || 1;
+      if (r !== lastRound) {
+        lastRound = r;
+        var rounds = p.rounds || {};
+        var info = rounds[r];
+        if (info) {
+          var div = el('div', 'round-sep');
+          div.appendChild(el('span', 'round-no', r + '회차'));
+          div.appendChild(el('span', 'round-label', info));
+          qPanel.appendChild(div);
+        }
+      }
       qPanel.appendChild(renderQuestion(p, q));
     });
     main.appendChild(qPanel);
