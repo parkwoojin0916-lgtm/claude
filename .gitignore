@@ -11,3 +11,6 @@ models/*.onnx
 node_modules/
 .wrangler/
 package-lock.json
+
+.netlify
+!gukeo/data/

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>박우진의 문제 풀이장</title>
+<meta name="description" content="내신 비문학 지문별 문제 풀이장">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <h1>박우진의 문제 풀이장</h1>
+      <p class="brand-sub">내신 비문학 · 지문별 실전 문제</p>
+    </div>
+    <div class="header-tools">
+      <div class="timer" id="timer" role="timer" aria-live="off">
+        <span class="timer-label">풀이 시간</span>
+        <span class="timer-value" id="timerValue">00:00</span>
+        <button type="button" class="timer-btn" id="timerBtn" aria-label="타이머 시작">시작</button>
+      </div>
+    </div>
+  </div>
+
+  <nav class="passage-nav" id="passageNav" aria-label="지문 선택">
+    <!-- 지문 버튼이 여기에 생성됩니다 -->
+  </nav>
+</header>
+
+<main id="main">
+  <!-- 지문 + 문제가 여기에 렌더링됩니다 -->
+</main>
+
+<footer class="site-footer">
+  <p>박우진의 문제 풀이장 · 개인 학습용</p>
+</footer>
+
+<div class="score-bar" id="scoreBar" hidden>
+  <div class="score-bar-inner">
+    <div class="score-summary" id="scoreSummary"></div>
+    <div class="score-actions">
+      <button type="button" class="btn btn-ghost" id="resetBtn">다시 풀기</button>
+      <button type="button" class="btn btn-primary" id="gradeBtn">채점하기</button>
+    </div>
+  </div>
+</div>
+
+<script src="data/passage1.js"></script>
+<script src="data/passage2.js"></script>
+<script src="data/passage3.js"></script>
+<script src="data/passage4.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
